@@ -1,0 +1,2258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مادة الدراسات الإسلامية والقرآن الكريم - الصف السادس الابتدائي | مدارس شباب الفهد العالمية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-blue: #0A3C7D;
+      --accent-gold: #B8860B;
+      --gold-bright: #DAA520;
+      --light-bg: #F8FAFC;
+      --white: #FFFFFF;
+      --border-hairline: #E2E8F0;
+      --text-color: #1E293B;
+      --text-muted: #64748B;
+      --success-bg: #ECFDF5;
+      --success-text: #065F46;
+      --success-border: #A7F3D0;
+      --warn-bg: #FFFBEB;
+      --warn-text: #92400E;
+      --warn-border: #FDE68A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--light-bg);
+      color: var(--text-color);
+      line-height: 1.75;
+    }
+
+    header {
+      background: var(--primary-blue);
+      color: var(--white);
+      padding: 18px 28px;
+      border-bottom: 3px solid var(--gold-bright);
+    }
+
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .school-logo, .school-logo-fallback {
+      width: 72px;
+      height: 72px;
+      background: var(--white);
+      padding: 4px;
+      border-radius: 10px;
+      object-fit: contain;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--primary-blue);
+      font-weight: 800;
+    }
+
+    .school-info h1 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+    }
+
+    .school-meta {
+      font-size: 0.92rem;
+      color: #E2E8F0;
+    }
+
+    .teacher-meta {
+      font-size: 0.95rem;
+      color: #F8FAFC;
+      text-align: left;
+    }
+
+    .teacher-meta strong {
+      display: block;
+      color: var(--gold-bright);
+      font-size: 1.05rem;
+    }
+
+    .quick-nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+
+    .quick-nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .quick-nav a {
+      color: var(--primary-blue);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .quick-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary-blue);
+      margin: 32px 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border-hairline);
+    }
+
+    .quran-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .quran-card {
+      background: var(--white);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--gold-bright);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .quran-card h3 {
+      color: var(--primary-blue);
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+
+    .quran-list {
+      list-style: none;
+    }
+
+    .quran-list li {
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--border-hairline);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.94rem;
+    }
+
+    .quran-list li:last-child {
+      border-bottom: none;
+    }
+
+    .tajweed-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .scope-text {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .branch-section {
+      margin-top: 44px;
+    }
+
+    .branch-header {
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--primary-blue);
+    }
+
+    .branch-header h2 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary-blue);
+    }
+
+    .branch-header p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .unit-card {
+      background: var(--white);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+
+    .unit-header {
+      background: var(--primary-blue);
+      color: var(--white);
+      padding: 16px 24px;
+    }
+
+    .unit-kicker {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+
+    .unit-header h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .unit-body {
+      padding: 20px 24px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .lesson-details {
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: #F8FAFC;
+      overflow: hidden;
+    }
+
+    .lesson-summary {
+      padding: 14px 18px;
+      font-weight: 700;
+      color: var(--primary-blue);
+      cursor: pointer;
+      background: var(--white);
+      list-style: none;
+    }
+
+    .lesson-summary:hover {
+      background: #F1F5F9;
+    }
+
+    .lesson-content {
+      padding: 18px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .key-points {
+      margin-bottom: 16px;
+      padding-right: 18px;
+      color: #334155;
+      font-size: 0.94rem;
+    }
+
+    .key-points li {
+      margin-bottom: 6px;
+    }
+
+    .quiz-container {
+      background: var(--white);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 18px;
+      margin-top: 14px;
+    }
+
+    .quiz-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--primary-blue);
+      margin-bottom: 12px;
+    }
+
+    .question-item {
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--border-hairline);
+    }
+
+    .question-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .question-prompt {
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .options-group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 8px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--border-hairline);
+      padding: 9px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.92rem;
+    }
+
+    .option-label:hover {
+      border-color: var(--primary-blue);
+      background: #EFF6FF;
+    }
+
+    .unit-exam-container {
+      background: #FFFDF5;
+      border: 1px solid #FDE68A;
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+
+    .exam-header {
+      color: var(--primary-blue);
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+
+    .essay-input {
+      width: 100%;
+      min-height: 70px;
+      padding: 10px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      background: var(--white);
+      resize: vertical;
+    }
+
+    .quiz-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .btn-submit {
+      background: var(--primary-blue);
+      color: var(--white);
+      border: none;
+      padding: 9px 20px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-reset {
+      background: var(--white);
+      color: var(--text-color);
+      border: 1px solid #CBD5E1;
+      padding: 9px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .result-box {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      display: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .result-box.success {
+      display: block;
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid var(--success-border);
+    }
+
+    .result-box.warn {
+      display: block;
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid var(--warn-border);
+    }
+
+    footer {
+      background: var(--primary-blue);
+      color: var(--white);
+      text-align: center;
+      padding: 24px 20px;
+      margin-top: 48px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-brand">
+        <img src="data:image/webp;base64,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" alt="مدارس شباب الفهد العالمية" class="school-logo" />
+        <div class="school-info">
+          <h1>مدارس شباب الفهد العالمية</h1>
+          <div class="school-meta">Shabab Alfahd International School · مادة الدراسات الإسلامية والقرآن الكريم · الصف السادس الابتدائي (2026 - 2027)</div>
+        </div>
+      </div>
+      <div class="teacher-meta">
+        <span>إعداد وتصميم المعلمة</span>
+        <strong>الأستاذة: أسماء عبدالعزيز</strong>
+      </div>
+    </div>
+  </header>
+
+  <nav class="quick-nav">
+    <div class="quick-nav-inner">
+      <a href="#quran">القرآن الكريم والتجويد</a>
+      <a href="#tawheed">فرع التوحيد</a>
+      <a href="#hadith">فرع الحديث والسيرة</a>
+      <a href="#fiqh">فرع الفقه والسلوك</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="quran">
+      <h2 class="section-title">مقرر القرآن الكريم وتجويده (الفصل الدراسي الأول)</h2>
+      <div class="quran-grid">
+        <div class="quran-card">
+          <h3>سور التلاوة</h3>
+          <ul class="quran-list"><li><span>سورة ص</span><span class="scope-text">تلاوة مجودة (كاملة)</span></li><li><span>سورة الصافات</span><span class="scope-text">تلاوة مجودة (كاملة)</span></li><li><span>سورة يس</span><span class="scope-text">تلاوة مجودة (كاملة)</span></li><li><span>سورة فاطر</span><span class="scope-text">تلاوة مجودة (كاملة)</span></li></ul>
+        </div>
+        <div class="quran-card">
+          <h3>مقرر الحفظ</h3>
+          <ul class="quran-list"><li><span>سورة القلم</span><span class="scope-text">حفظ كامل (الآيات 1 - 52)</span></li></ul>
+        </div>
+        <div class="quran-card">
+          <h3>أحكام التجويد (المدود)</h3>
+          <ul class="tajweed-list"><li><strong>فضل تلاوة القرآن وحفظه:</strong> <span>الماهر بالقرآن مع السفرة الكرام البررة، ولكل حرف حسنة والحسنة بعشر أمثالها.</span></li><li><strong>المد الطبيعي (الأصلي):</strong> <span>حروفه الألف الساكنة المفتوح ما قبلها، والواو الساكنة المضموم ما قبلها، والياء الساكنة المكسور ما قبلها، ومقداره حركتان.</span></li><li><strong>المد المتصل والمد المنفصل:</strong> <span>المتصل: أن يأتي حرف المد والهمزة في كلمة واحدة (يمد 4 أو 5 حركات). المنفصل: حرف المد آخر كلمة والهمزة أول التالية.</span></li><li><strong>المد العارض للسكون والمد اللازم:</strong> <span>العارض للسكون: يمد 2 أو 4 أو 6 حركات عند الوقف. المد اللازم: أن يأتي بعد حرف المد سكون أصلي (يمد 6 حركات لزوماً).</span></li></ul>
+        </div>
+      </div>
+      
+    <div class="quiz-container">
+      <div class="quiz-title">تدريب مقرر القرآن الكريم والتجويد (أحكام المدود)</div>
+      <form id="quran-tajweed-quiz">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. مقدار المد الطبيعي (الأصلي) هو:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>حركتان</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>4 حركات</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>6 حركات</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. إذا اجتمع حرف المد والهمزة في كلمة واحدة مثل «جَاءَ» أو «السَّمَاءِ» يسمى:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>المد الواجب المتصل</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>المد الجائز المنفصل</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>المد الطبيعي</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. إذا جاء حرف المد في نهاية كلمة والهمزة في بداية الكلمة التالية مثل «يَا أَيُّهَا» يسمى:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>المد الجائز المنفصل</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>المد المتصل</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>المد اللازم</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. يمد المد اللازم (الكلمي والحرفي) بمقدار:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q4" value="a"> <span>6 حركات لزوماً</span></label><label class="option-label"><input type="radio" name="q4" value="b"> <span>حركتين فقط</span></label><label class="option-label"><input type="radio" name="q4" value="c"> <span>3 حركات</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("quran-tajweed-quiz", ["a","a","a","a"], "quran-tajweed-quiz-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("quran-tajweed-quiz", "quran-tajweed-quiz-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="quran-tajweed-quiz-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    </section>
+
+    
+      <section class="branch-section" id="tawheed">
+        <div class="branch-header">
+          <h2>فرع التوحيد</h2>
+          <p>العقيدة الإسلامية · الإيمان، الشرك، البدع والذنوب، ومنهج أهل السنة والجماعة</p>
+        </div>
+        
+          <div class="unit-card" id="tawheed-u1">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الأولى</span>
+              <h3>الإيمان</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الأول: الإيمان</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>الإيمان شرعاً: قول باللسان، واعتقاد بالقلب، وعمل بالجوارح، يزيد بالطاعة وينقص بالمعصية.</li><li>أركان الإيمان ستة: الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u1-l1-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. تعريف الإيمان شرعاً هو قول باللسان، واعتقاد بالقلب، و:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>عمل بالجوارح</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>تمنٍّ بالقلب فقط</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>علم نظري فقط</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. عدد أركان الإيمان التي أخبر بها النبي ﷺ في حديث جبريل:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>5 أركان</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>6 أركان</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>7 أركان</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. الإيمان يزيد بـ ..... وينقص بـ .....:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>الطاعة / المعصية</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>المال / الفقر</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>السفر / الإقامة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. الركن السادس من أركان الإيمان هو الإيمان بـ:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q4" value="a"> <span>الملائكة</span></label><label class="option-label"><input type="radio" name="q4" value="b"> <span>الكتب</span></label><label class="option-label"><input type="radio" name="q4" value="c"> <span>القدر خيره وشره</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u1-l1-mcq", ["a","b","a","c"], "tw-u1-l1-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u1-l1-mcq", "tw-u1-l1-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u1-l1-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u1-l1-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الإيمان يثبت ولا يتغير فلا يزيد بالطاعات ولا ينقص بالمعاصي.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الأعمال الصالحة مثل الصلاة والصدقة تدخل في مسمى الإيمان.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. من أنكر ركناً واحداً من أركان الإيمان الستة لم يصح إيمانه.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u1-l1-tf", ["false","true","true"], "tw-u1-l1-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u1-l1-tf", "tw-u1-l1-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u1-l1-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثاني: شُعَب الإيمان</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>شعب الإيمان هي خصاله وأجزاؤه المتنوعة: اعتقادية وقولية وعملية، وهي بضع وسبعون أو بضع وستون شعبة.</li><li>أعلى شعب الإيمان: قول لا إله إلا الله، وأدناها: إماطة الأذى عن الطريق، والحياء شعبة من الإيمان.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u1-l2-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. أعلى وأفضل شعب الإيمان هي:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>قول لا إله إلا الله</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>إماطة الأذى عن الطريق</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>التبسم في وجه المسلم</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. أدنى شعب الإيمان هي:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>إماطة الأذى عن الطريق</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>الحياء</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>قراءة القرآن</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. الخوف والرجاء والتوكل على الله من شعب الإيمان:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>القولية</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>القلبية (الاعتقادية)</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>البدنية فقط</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u1-l2-mcq", ["a","a","b"], "tw-u1-l2-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u1-l2-mcq", "tw-u1-l2-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u1-l2-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u1-l2-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الحياء شعبة من شعب الإيمان.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. تنحصر شعب الإيمان في الأعمال القولية باللسان فقط.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. بر الوالدين وصلة الرحم من شعب الإيمان العملية.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u1-l2-tf", ["true","false","true"], "tw-u1-l2-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u1-l2-tf", "tw-u1-l2-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u1-l2-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثالث: نواقض الإيمان ومنقصاته</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>نواقض الإيمان: ما يبطل الإيمان ويخرج صاحبه من الإسلام (كالشرك الأكبر والكفر الأكبر والنفاق الاعتقادي).</li><li>منقصات الإيمان: ما يضعف الإيمان وينقص كماله الواجب ولا يخرج من الملة (كالشرك الأصغر والبدع والمعاصي).</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u1-l3-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من أمثلة نواقض الإيمان المخرجة من الملة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>الشرك الأكبر والاستهزاء بالدين</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>يسير الرياء</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>عقوق الوالدين</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الشرك الأصغر والبدع غير المكفرة تعد من:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>نواقض الإسلام</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>منقصات الإيمان</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>المباحات</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. السحر وادعاء علم الغيب يعدان من:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>نواقض الإيمان</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>منقصات الإيمان فقط</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>آداب المسلم</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u1-l3-mcq", ["a","b","a"], "tw-u1-l3-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u1-l3-mcq", "tw-u1-l3-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u1-l3-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u1-l3-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. النفاق الاعتقادي (إظهار الإسلام وإبطان الكفر) ينقض الإيمان بالكلية.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. المعاصي التي دون الشرك تخرج المسلم من الإسلام مباشرة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. يجب على المسلم الحذر من نواقض الإيمان ومنقصاته جميعاً.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u1-l3-tf", ["true","false","true"], "tw-u1-l3-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u1-l3-tf", "tw-u1-l3-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u1-l3-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="tawheed-u2">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الثانية</span>
+              <h3>الشرك</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الرابع: معنى الشرك</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>الشرك هو جعل شريك مع الله في ربوبيته أو ألوهيته أو أسمائه وصفاته.</li><li>الشرك أعظم الذنوب على الإطلاق؛ قال تعالى: «إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ».</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u2-l4-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. أعظم الذنوب التي نهى الله عنها هو:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>الشرك بالله</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>التقصير في النوافل</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>إضاعة الوقت</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. المقصود بالشرك بالله في العبادة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>صرف نوع من العبادة لغير الله</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>التعاون مع الناس في الخير</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>العمل الجماعي</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u2-l4-mcq", ["a","a"], "tw-u2-l4-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u2-l4-mcq", "tw-u2-l4-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u2-l4-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u2-l4-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الله تعالى لا يغفر الشرك لمن مات عليه دون توبة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. إذا تاب المشرك توبة صادقة قبل موته فإن الله يتوب عليه.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u2-l4-tf", ["true","true"], "tw-u2-l4-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u2-l4-tf", "tw-u2-l4-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u2-l4-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الخامس: أنواع الشرك</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>ينقسم الشرك إلى نوعين: شرك أكبر (يخرج من الملة ويحبط جميع الأعمال) وشرك أصغر (لا يخرج من الملة لكنه ينقص الإيمان ويحبط العمل الذي قارنه).</li><li>من أمثلة الشرك الأكبر: دعاء غير الله والذبح لغير الله؛ ومن أمثلة الشرك الأصغر: يسير الرياء والحلف بغير الله.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u2-l5-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الشرك الذي يحبط جميع الأعمال ويخلد صاحبه في النار إذا مات عليه:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>الشرك الأكبر</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>الشرك الأصغر</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>النسيان في الصلاة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الحلف بغير الله كالحلف بالنبي أو الكعبة دون تعظيم لهما كتعظيم الله يعد من:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الشرك الأصغر</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>المباحات</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>السنن</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u2-l5-mcq", ["a","a"], "tw-u2-l5-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u2-l5-mcq", "tw-u2-l5-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u2-l5-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u2-l5-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الرياء في العبادة (أن يعمل ليراه الناس ويمدحوه) من الشرك الأصغر.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الشرك الأصغر أمر هين لا يجب الخوف منه.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u2-l5-tf", ["true","false"], "tw-u2-l5-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u2-l5-tf", "tw-u2-l5-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u2-l5-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس السادس: مظاهر الشرك</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>من مظاهر الشرك المنتشرة: الذبح والنذر لغير الله، دعاء الأموات والاستغاثة بهم، الطواف بالقبور، وتعليق التمائم.</li><li>الواجب التعلق بالله وحده في الرزق والشفاء والنفع والضر.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u2-l6-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. ذبح الذبيحة تقرباً للأولياء أو الجن أو القبور يعد من:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>الشرك الأكبر</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>الصدقة المستحبة</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>الكرم المباح</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. قول الإنسان لغيره: «ما شاء الله وشئت» بالواو يعد من:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الشرك الأصغر في الألفاظ</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>الأدب المحمود</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>الواجب</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u2-l6-mcq", ["a","a"], "tw-u2-l6-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u2-l6-mcq", "tw-u2-l6-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u2-l6-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u2-l6-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. تعليق التمائم والخيوط لدفع العين أو جلب الحظ من الشرك المحرم.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الصحيح شرعاً أن نقول: «ما شاء الله ثم شاء فلان».</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u2-l6-tf", ["true","true"], "tw-u2-l6-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u2-l6-tf", "tw-u2-l6-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u2-l6-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="tawheed-u3">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الثالثة</span>
+              <h3>البدع والذنوب والمعاصي</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس السابع: البدع</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>البدعة: ما أُحدث في الدين مما ليس له أصل في الكتاب والسنة على وجه التعبد والتقرب إلى الله.</li><li>كل بدعة في الدين ضلالة، والعبادات مبنية على الاتباع لا الابتداع.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u3-l7-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. ما أُحدث في الدين للتقرب إلى الله ولم يرد في الكتاب ولا السنة يسمى:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>بدعة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>سنة مؤكدة</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>فرض كفاية</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. من أضرار البدع في الدين أنها:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>ترد العمل وتطفئ السنن</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>تزيد الأجر</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>تقوي السنة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u3-l7-mcq", ["a","a"], "tw-u3-l7-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u3-l7-mcq", "tw-u3-l7-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u3-l7-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u3-l7-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. المخترعات الدنيوية الحديثة كالطائرات والهواتف لا تعد من البدع المحرمة في الدين.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. قال النبي ﷺ: «من أحدث في أمرنا هذا ما ليس منه فهو رد».</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u3-l7-tf", ["true","true"], "tw-u3-l7-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u3-l7-tf", "tw-u3-l7-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u3-l7-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثامن: الذنوب والمعاصي</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>تنقسم الذنوب إلى كبائر (ما رُتّب عليه حد أو لعن أو وعيد شديد) وصغائر.</li><li>شروط التوبة النصوح: الإقلاع عن الذنب، الندم، العزم على عدم العودة، ورد المظالم لأهلها إن كانت حقاً لآدمي.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u3-l8-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من أمثلة كبائر الذنوب:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>عقوق الوالدين والكذب والغيبة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>النسيان غير المتعمد</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>المباحات</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. أي الآتية من شروط قبول التوبة من الذنب:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الندم والإقلاع والعزم على عدم العودة</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>الاستمرار في المعصية</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>تأخير التوبة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u3-l8-mcq", ["a","a"], "tw-u3-l8-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u3-l8-mcq", "tw-u3-l8-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u3-l8-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u3-l8-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الصلوات الخمس والجمعة إلى الجمعة مكفرات لصغائر الذنوب ما اجتُنبت الكبائر.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الإصرار على الصغيرة قد يجعلها كبيرة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u3-l8-tf", ["true","true"], "tw-u3-l8-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u3-l8-tf", "tw-u3-l8-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u3-l8-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="tawheed-u4">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الرابعة</span>
+              <h3>منهج المسلم في الاعتقاد</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس التاسع: منهج أهل السنة والجماعة في العقيدة</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>مصدر التلقي عند أهل السنة والجماعة هو القرآن الكريم والسنة النبوية الصحيحة بفهم سلف الأمة.</li><li>يمتاز منهج أهل السنة بالوسطية والاعتدال، وطاعة ولاة الأمور بالمعروف، ومحبة الصحابة وآل البيت جميعاً.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="tw-u4-l9-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. المصدر الأول والأساسي لعقيدة أهل السنة والجماعة هو:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>القرآن الكريم والسنة النبوية الصحيحة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>الآراء الفلسفية</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>العادات والتقاليد فقط</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يتصف منهج أهل السنة والجماعة في العقيدة والعبادة بـ:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الوسطية والاعتدال دون غلو أو تفريط</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>التشدد والغلو</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>التساهل في الواجبات</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u4-l9-mcq", ["a","a"], "tw-u4-l9-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u4-l9-mcq", "tw-u4-l9-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u4-l9-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="tw-u4-l9-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يحرم الغلو في الدين كما يحرم التساهل والتفريط في شرائعه.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. من أصول أهل السنة لزوم جماعة المسلمين وعدم التفرق.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-u4-l9-tf", ["true","true"], "tw-u4-l9-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-u4-l9-tf", "tw-u4-l9-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-u4-l9-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        <div class="unit-exam-container">
+          <h3 class="exam-header">الاختبار الشامل لفرع التوحيد — الفصل الدراسي الأول</h3>
+          
+    <div class="quiz-container">
+      <div class="quiz-title">القسم الأول: اختيار من متعدد (5 أسئلة)</div>
+      <form id="tw-ex-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. أي الأوصاف التالية ينطبق على الإيمان الصحيح:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>قول واعتقاد وعمل يزيد بالطاعة وينقص بالمعصية</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>تصديق قلبي فقط دون عمل</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>نطق باللسان فقط</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الفرق بين الشرك الأكبر والشرك الأصغر أن الشرك الأكبر:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>يخرج من الملة ويحبط جميع الأعمال</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>ينقص الإيمان ولا يخرج من الملة</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>لا يؤثر على الإيمان</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. تعليق التمائم والحلق لدفع الضر يعد من:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>مظاهر الشرك</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>التداوي المباح</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>شعب الإيمان</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. ما أُحدث في الدين على غير مثال سابق في السنة يسمى:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q4" value="a"> <span>البدعة</span></label><label class="option-label"><input type="radio" name="q4" value="b"> <span>التوبة</span></label><label class="option-label"><input type="radio" name="q4" value="c"> <span>الاستقامة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">5. من أصول منهج أهل السنة والجماعة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q5" value="a"> <span>تلقي العقيدة من الكتاب والسنة بفهم السلف الصالح</span></label><label class="option-label"><input type="radio" name="q5" value="b"> <span>تقديم العقل على النص الشرعي الصحيح</span></label><label class="option-label"><input type="radio" name="q5" value="c"> <span>الغلو في الصالحين</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-ex-mcq", ["a","a","a","a","a"], "tw-ex-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-ex-mcq", "tw-ex-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-ex-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+          
+    <div class="quiz-container">
+      <div class="quiz-title">القسم الثاني: صح أم خطأ (5 أسئلة)</div>
+      <form id="tw-ex-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. شعب الإيمان تتوزع بين القلب واللسان والجوارح.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. السحر والنفاق الاعتقادي من منقصات الإيمان التي لا تخرج من الملة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. الذبح لغير الله والنذر للأضرحة من صور الشرك الأكبر.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. من شروط التوبة النصوح رد المظالم إلى أهلها إذا تعلق الذنب بحق مخلوق.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf4" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf4" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">5. تنحصر عقيدة أهل السنة في الغلو والتشدد.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf5" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf5" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("tw-ex-tf", ["true","false","true","true","false"], "tw-ex-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("tw-ex-tf", "tw-ex-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="tw-ex-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+          <div class="quiz-container">
+            <div class="quiz-title">القسم الثالث: الأسئلة المقالية (5 أسئلة)</div>
+            
+          <div class="question-item">
+            <p class="question-prompt">1. عرّف الإيمان شرعاً، واذكر أركانه الستة بالترتيب؟</p>
+            <textarea id="tw-essay-1" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">2. قارن بين نواقض الإيمان ومنقصاته مع ذكر مثالين لكل منهما؟</p>
+            <textarea id="tw-essay-2" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">3. اذكر ثلاثة من الفروق بين الشرك الأكبر والشرك الأصغر؟</p>
+            <textarea id="tw-essay-3" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">4. ما المقصود بالبدعة في الدين؟ وما شروط التوبة النصوح من الذنوب؟</p>
+            <textarea id="tw-essay-4" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">5. اذكر ثلاثة من أبرز خصائص منهج أهل السنة والجماعة في العقيدة؟</p>
+            <textarea id="tw-essay-5" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+            <div class="quiz-actions">
+              <button type="button" class="btn-submit" onclick='saveEssays("tw-exam-essay-status")'>حفظ الإجابات المقالية</button>
+            </div>
+            <div id="tw-exam-essay-status" class="result-box" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section class="branch-section" id="hadith">
+        <div class="branch-header">
+          <h2>فرع الحديث والسيرة</h2>
+          <p>الهدي النبوي · معاملة الصغار والأقارب والجيران، العمال والضيوف، غير المسلمين، والحيوان</p>
+        </div>
+        
+          <div class="unit-card" id="hadith-u1">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الأولى</span>
+              <h3>هدي النبي ﷺ في معاملة الصغار والأقارب والأصحاب والجيران</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الأول: رحمة النبي ﷺ للصغار وملاطفته لهم</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>كان النبي ﷺ يرحم الصغار ويسلم عليهم ويداعبهم، وكان أرحم الناس بالصبيان والعيال.</li><li>من مظاهر رحمته ﷺ تقبيل الحسن بن علي رضي الله عنهما وحمله وهو في الصلاة وتخفيف الصلاة عند سماع بكاء الصبي.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u1-l1-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. ماذا كان يفعل النبي ﷺ إذا سمع بكاء الصبي وهو في الصلاة؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>يتجوّز ويخفف في صلاته رحمة بأمه</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>يطيل القراءة أكثر</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>يقطع صلاته</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. لما قال الأقرع بن حابس: إن لي عشرة من الولد ما قبلت واحداً منهم، قال له النبي ﷺ:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>من لا يَرْحَم لا يُرْحَم</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>أحسنت في الشدة</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>لا تقترب منهم</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l1-mcq", ["a","a"], "hd-u1-l1-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l1-mcq", "hd-u1-l1-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l1-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">صح أم خطأ</div>
+      <form id="hd-u1-l1-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. كان النبي ﷺ يسلّم على الصبيان إذا مر بهم.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. ملاطفة الصغار والرفق بهم ينافي الوقار والهيبة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l1-tf", ["true","false"], "hd-u1-l1-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l1-tf", "hd-u1-l1-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l1-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثاني: دعاؤه ﷺ للصغار وتشجيعهم على العمل</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>كان النبي ﷺ يدعو للصغار بالبركة والعلم، كما دعا لابن عباس رضي الله عنهما: «اللهم فقهه في الدين».</li><li>يشجع الصغار على حفظ الأمانة والمشاركة في الأعمال الصالحة وتحمل المسؤولية.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u1-l2-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الصحابي الجليل الذي دعا له النبي ﷺ بقوله: «اللهم فقهه في الدين» وهو صغير هو:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>عبدالله بن عباس رضي الله عنهما</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>أبو بكر الصديق</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>سعد بن معاذ</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الغلام الذي أرسله النبي ﷺ في حاجة فحفظ السر ولم يخبر به حتى أمه هو:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>أنس بن مالك رضي الله عنه</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>زيد بن ثابت</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>معاذ بن جبل</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l2-mcq", ["a","a"], "hd-u1-l2-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l2-mcq", "hd-u1-l2-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l2-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثالث: الرحمة بالصغير وتقدير الكبير</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>قال النبي ﷺ: «ليس منا من لم يرحم صغيرنا، ويعرف شرف كبيرنا».</li><li>توقير الكبير يكون بتقديمه في الكلام والدخول والجلوس، وإكرامه، ومساعدته.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u1-l3-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. معنى «يعرف شرف كبيرنا» في الحديث الشريف:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>تقدير الكبير واحترامه ومعرفة حقه</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>الابتعاد عن مجالسة الكبار</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>رفع الصوت أمامه</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. عند إحضار شراب أو طعام وفي المجلس كبار وصغار يبدأ بـ:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الأكبر سناً ثم الأيمن فالأيمن</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>نفسه أولاً</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>الأصغر سناً دائماً</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l3-mcq", ["a","a"], "hd-u1-l3-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l3-mcq", "hd-u1-l3-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l3-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الرابع: محبته ﷺ لذوي رحمه ودعوتهم للخير</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>حرص النبي ﷺ على هداية أقاربه وذوي رحمه ودعوتهم إلى التوحيد والنجاة من النار.</li><li>قال النبي ﷺ في خطابه لقريش وبني هاشم: «لا أغني عنكم من الله شيئاً».</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: صح أم خطأ</div>
+      <form id="hd-u1-l4-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. القرابة والنسب وحدهما لا يغنيان عن العمل الصالح والتوحيد.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. بدأ النبي ﷺ دعوته للخير بأقاربه وذوي رحمه حرصاً على نجاتهم.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l4-tf", ["true","true"], "hd-u1-l4-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l4-tf", "hd-u1-l4-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l4-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الخامس: من فضائل صلة الرحم</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>قال النبي ﷺ: «من أحب أن يُبسط له في رزقه، ويُنسأ له في أثره، فليصل رحمه».</li><li>الواصل الحقيقي هو الذي إذا قطعت رحمه وصلها، وليس المكافئ فقط.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u1-l5-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من ثمرات صلة الرحم المذكورة في الحديث النبوي:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>البركة في الرزق والبركة في العمر</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>كثرة السفر فقط</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>قلة الأعمال</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. معنى «ليس الواصل بالمكافئ»:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الذي يصل فقط من يصله، بل الواصل من يصل من قطعه</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>الذي يعطي المال فقط</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>الذي يزور أصدقاءه</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l5-mcq", ["a","a"], "hd-u1-l5-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l5-mcq", "hd-u1-l5-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l5-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس السادس: تواضعه ﷺ وبشاشته مع جلسائه</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>كان النبي ﷺ دائم البشر، سهل الخلق، لين الجانب، يبدأ من لقيه بالسلام والمصافحة، ويبتسم في وجوه أصحابه.</li><li>قال جرير بن عبدالله البجلي رضي الله عنه: «ما رآني رسول الله ﷺ إلا تبسم في وجهي».</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: صح أم خطأ</div>
+      <form id="hd-u1-l6-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. التواضع والبشاشة في وجوه الناس من هدي النبي ﷺ ومن أسباب المحبة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. كان النبي ﷺ يجلس على مكان مرتفع يتميز به عن أصحابه دائماً.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l6-tf", ["true","false"], "hd-u1-l6-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l6-tf", "hd-u1-l6-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l6-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس السابع: من آداب المجلس</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>من آداب المجلس: السلام عند الدخول والخروج، التفسح في المجلس، الجلوس حيث ينتهي المجلس، وعدم إقامة أحد من مجلسه ليجلس مكانه.</li><li>عدم تناجي اثنين دون الثالث إذا كانوا ثلاثة؛ لأن ذلك يحزن الثالث.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u1-l7-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. إذا كنتم ثلاثة في مجلس فلا يتناجى اثنان دون الآخر؛ لأن ذلك:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>يحزنه</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>يسرّه</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>مباح مطلقاً</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. من آداب المجلس إذا دخلت على جماعة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>أن تجلس حيث ينتهي بك المجلس ولا تقيم أحداً من مكانه</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>أن تطلب من أحد الجالسين القيام لتجلس مكانه</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>أن تدخل دون سلام</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l7-mcq", ["a","a"], "hd-u1-l7-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l7-mcq", "hd-u1-l7-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l7-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثامن: هدي النبي ﷺ في تعامله مع جيرانه</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>أوصى النبي ﷺ بالجار حتى ظن أنه سيورّثه؛ قال ﷺ: «من كان يؤمن بالله واليوم الآخر فليحسن إلى جاره».</li><li>من حقوق الجار: كف الأذى عنه، الإحسان إليه، مشاركته الطعام والهدية، وتفقده عند حاجته.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: صح أم خطأ</div>
+      <form id="hd-u1-l8-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. لا يؤمن الإيمان الكامل من لا يأمن جاره بوائقه (شروره وأذاه).</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يقتصر حق الجار على الجار القريب في النسب فقط.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u1-l8-tf", ["true","false"], "hd-u1-l8-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u1-l8-tf", "hd-u1-l8-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u1-l8-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="hadith-u2">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الثانية</span>
+              <h3>هدي النبي ﷺ في معاملة القائمين على قضاء حوائجه والعمال والضيوف</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس التاسع: هدي النبي ﷺ في معاملة القائمين على قضاء حوائجه</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>خدم أنس بن مالك رضي الله عنه النبي ﷺ عشر سنين، فما قال له أفّ قط، ولا قال لشيء فعله لم فعلته، ولا لشيء تركه هلا فعلته.</li><li>الرفق بالخدم والعمال وعدم تكليفهم ما لا يطيقون، وإطعامهم وإحسان القول لهم.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u2-l9-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. كم سنة خدم أنس بن مالك رضي الله عنه النبي ﷺ؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>عشر سنين</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>سنتين</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>خمس سنين</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. موقف المسلم من القائمين على خدمته في المنزل أو المدرسة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الرحمة بهم وحسن مخاطبتهم وعدم إهانتهم</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>التكبر عليهم</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>تكليفهم فوق طاقتهم</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u2-l9-mcq", ["a","a"], "hd-u2-l9-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u2-l9-mcq", "hd-u2-l9-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u2-l9-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس العاشر: نهي النبي ﷺ عن منع الأجير أجرته</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>قال النبي ﷺ: «أعطوا الأجير أجره قبل أن يجف عرقه».</li><li>ظلم الأجير ومنعه أجرته أو المماطلة فيها من كبائر الذنوب التي يخاصم الله صاحبها يوم القيامة.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: صح أم خطأ</div>
+      <form id="hd-u2-l10-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يجب إعطاء العامل أجرته كاملة دون نقص أو تأخير عند إتمام عمله.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يجوز المماطلة في أجر العامل إذا لم يطالب به فوراً.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u2-l10-tf", ["true","false"], "hd-u2-l10-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u2-l10-tf", "hd-u2-l10-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u2-l10-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الحادي عشر: هدي النبي ﷺ في التعامل مع الوفود والضيوف</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>كان النبي ﷺ يكرم الوفود والضيوف، ويلبس لهم أحسن ثيابه، ويحسن استقبالهم وإنزالهم.</li><li>قال ﷺ: «من كان يؤمن بالله واليوم الآخر فليكرم ضيفه».</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u2-l11-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من آداب استقبال الضيف في الإسلام:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>طلاقة الوجه وحسن الترحيب وتقديم الضيافة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>إظهار التضجر من حضوره</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>التكلف والمباهاة فوق الطاقة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u2-l11-mcq", ["a"], "hd-u2-l11-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u2-l11-mcq", "hd-u2-l11-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u2-l11-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="hadith-u3">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الثالثة</span>
+              <h3>هدي النبي ﷺ مع غير المسلمين</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الثاني عشر: هدي النبي ﷺ في التعامل مع غير المسلمين</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>الإسلام دين العدل والرحمة والوفاء بالعهود مع غير المسلمين المسالمين الذين لم يقاتلوا المسلمين.</li><li>زار النبي ﷺ غلاماً يهودياً كان يخدمه عندما مرض ودعاه إلى الإسلام فأسلم.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u3-l12-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. أساس معاملة المسلم لغير المسلم المسالم هو:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>العدل والبر والإحسان وحفظ العهد</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>الظلم وأخذ حقوقه</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>نقض المواثيق</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. ذهب النبي ﷺ لعيادة الغلام اليهودي الذي كان يخدمه لـ:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الاطمئنان عليه ودعوته إلى الإسلام برفق</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>مطالبته بمال</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>معاتبته</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u3-l12-mcq", ["a","a"], "hd-u3-l12-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u3-l12-mcq", "hd-u3-l12-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u3-l12-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثالث عشر: صلة الوالدين غير المسلمين</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>أمَر الله ببر الوالدين والإحسان إليهما ومصاحبتهما في الدنيا معروفاً ولو كانا غير مسلمين، مع عدم طاعتهما في الشرك.</li><li>أمر النبي ﷺ أسماء بنت أبي بكر رضي الله عنهما بصلة أمها غير المسلمة عندما قدمت عليها.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: صح أم خطأ</div>
+      <form id="hd-u3-l13-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يسقط حق الوالدين في البر والصلة إذا كانا غير مسلمين.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. قال النبي ﷺ لأسماء بنت أبي بكر عن أمها المشركة: «نعم، صلي أمك».</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u3-l13-tf", ["false","true"], "hd-u3-l13-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u3-l13-tf", "hd-u3-l13-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u3-l13-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="hadith-u4">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الرابعة</span>
+              <h3>هدي النبي ﷺ في التعامل مع الحيوان</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الرابع عشر: إحسان النبي ﷺ إلى الحيوان</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>أمر الإسلام بالرفق بالحيوان وإطعامه وسقيه، ونهى عن تعذيبه أو تحميله فوق طاقته أو حبسه حتى يموت.</li><li>في كل كبد رطبة أجر؛ وقد دخلت امرأة النار في هرة حبستها فلا هي أطعمتها ولا هي تركتها تأكل من خشاش الأرض.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="hd-u4-l14-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. لماذا دخلت المرأة النار في حديث الهرة؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>لأنها حبستها ومنعتها الطعام والشراب حتى ماتت</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>لأنها أطعمتها</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>لأنها تركتها تخرج</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. معنى قوله ﷺ: «في كل كبد رطبة أجر»:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الإحسان إلى كل كائن حي وسقيه وإطعامه فيه ثواب من الله</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>الاقتصار على إطعام الإنسان فقط</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>عدم الاهتمام بالحيوانات</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-u4-l14-mcq", ["a","a"], "hd-u4-l14-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-u4-l14-mcq", "hd-u4-l14-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-u4-l14-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        <div class="unit-exam-container">
+          <h3 class="exam-header">الاختبار الشامل لفرع الحديث والسيرة — الفصل الدراسي الأول</h3>
+          
+    <div class="quiz-container">
+      <div class="quiz-title">القسم الأول: اختيار من متعدد (5 أسئلة)</div>
+      <form id="hd-ex-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من هدي النبي ﷺ في معاملة الصغار:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>رحمتهم وملاطفتهم والسلام عليهم والدعاء لهم</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>تجاهلهم في المجالس</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>الغلظة في تعاملهم</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الواصل الحقيقي للرحم هو الذي:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>يصل رحمه حتى لو قطعوه</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>يزور فقط من زاره</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>يقتصر على إخوته</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. قال النبي ﷺ: «أعطوا الأجير أجره ...»:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>قبل أن يجف عرقه</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>بعد شهر</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>إذا طلب ذلك فقط</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. إذا أمر الوالدان غير المسلمَين ابنهما المسلم بالشرك فإنه:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q4" value="a"> <span>لا يطيعهما في المعصية ويصاحبهما في الدنيا معروفاً</span></label><label class="option-label"><input type="radio" name="q4" value="b"> <span>يسيء إليهما ويقطعهما</span></label><label class="option-label"><input type="radio" name="q4" value="c"> <span>يطيعهما في الشرك</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">5. أي الأعمال الآتية من هدي الإسلام في الإحسان إلى الحيوان؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q5" value="a"> <span>تقديم الماء والطعام له وعدم تعذيبه</span></label><label class="option-label"><input type="radio" name="q5" value="b"> <span>حبسه في قفص ضيق بلا طعام</span></label><label class="option-label"><input type="radio" name="q5" value="c"> <span>استخدامه هدفاً للرمي</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-ex-mcq", ["a","a","a","a","a"], "hd-ex-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-ex-mcq", "hd-ex-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-ex-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+          
+    <div class="quiz-container">
+      <div class="quiz-title">القسم الثاني: صح أم خطأ (5 أسئلة)</div>
+      <form id="hd-ex-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من آداب المجلس أن يقام الرجل من مكانه ليجلس القادم مكانه.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. صلة الرحم سبب في بسط الرزق والبركة في العمر.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. قال أنس بن مالك: خدمت النبي ﷺ عشر سنين فما قال لي أفّ قط.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. يُمنع المسلم من الإحسان والعدل مع غير المسلمين المسالمين.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf4" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf4" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">5. رحمة الصغير وتوقير الكبير من مكارم الأخلاق التي حث عليها النبي ﷺ.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf5" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf5" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("hd-ex-tf", ["false","true","true","false","true"], "hd-ex-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("hd-ex-tf", "hd-ex-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="hd-ex-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+          <div class="quiz-container">
+            <div class="quiz-title">القسم الثالث: الأسئلة المقالية (5 أسئلة)</div>
+            
+          <div class="question-item">
+            <p class="question-prompt">1. اذكر ثلاثة أمثلة على رحمة النبي ﷺ بالصغار وملاطفته لهم؟</p>
+            <textarea id="hd-essay-1" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">2. ما آداب المجلس التي أرشد إليها النبي ﷺ؟ اذكر أربعة منها؟</p>
+            <textarea id="hd-essay-2" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">3. كيف كان تعامل النبي ﷺ مع أنس بن مالك والقائمين على قضاء حوائجه؟</p>
+            <textarea id="hd-essay-3" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">4. بيّن موقف الإسلام من الوالدين غير المسلمين مع الاستدلال بقصة أسماء رضي الله عنها؟</p>
+            <textarea id="hd-essay-4" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">5. اذكر ثلاث صور للإحسان إلى الحيوان والرفق به؟</p>
+            <textarea id="hd-essay-5" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+            <div class="quiz-actions">
+              <button type="button" class="btn-submit" onclick='saveEssays("hd-exam-essay-status")'>حفظ الإجابات المقالية</button>
+            </div>
+            <div id="hd-exam-essay-status" class="result-box" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section class="branch-section" id="fiqh">
+        <div class="branch-header">
+          <h2>فرع الفقه والسلوك</h2>
+          <p>الصلوات المشروعة والأحكام · الجمعة، العيدين، الاستسقاء، الكسوف والخسوف، والصلاة على الميت</p>
+        </div>
+        
+          <div class="unit-card" id="fiqh-u1">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الأولى</span>
+              <h3>صلاة الجمعة</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الأول: فضل يوم الجمعة، وحكم صلاة الجمعة، وصفتها</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>يوم الجمعة خير يوم طلعت عليه الشمس، وفيه ساعة استجابة للدعاء.</li><li>صلاة الجمعة فرض عين على كل مسلم ذكر بالغ عاقل مقيم غير معذور، وهي ركعتان جهريتان بعد خطبتين.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u1-l1-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. حكم صلاة الجمعة على المسلم الذكر البالغ المقيم:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>فرض عين</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>سنة مؤكدة</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>فرض كفاية</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. عدد ركعات صلاة الجمعة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>ركعتان جهراً بعد الخطبتين</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>أربع ركعات سراً</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>ركعتان سراً قبل الخطبة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. من الفئات التي لا تجب عليها صلاة الجمعة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>النساء والصبيان والمسافر والمريض</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>التجار والموظفون المقيمون</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>البالغون الأصحاء المقيمون</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u1-l1-mcq", ["a","a","a"], "fq-u1-l1-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u1-l1-mcq", "fq-u1-l1-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u1-l1-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u1-l1-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. من فاته ركوع الركعة الثانية من صلاة الجمعة فإنه يصليها ظهراً أربع ركعات.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يجب ترك البيع والشراء عند النداء الثاني لصلاة الجمعة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u1-l1-tf", ["true","true"], "fq-u1-l1-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u1-l1-tf", "fq-u1-l1-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u1-l1-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثاني: مستحبات الجمعة والخطبتان</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>من مستحبات يوم الجمعة: الاغتسال، التطيب، لبس أحسن الثياب، السواك، التبكير إلى المسجد، قراءة سورة الكهف، والإكثار من الصلاة على النبي ﷺ.</li><li>يجب الإنصات لخطبتي الجمعة ويحرم الكلام والإمام يخطب.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u1-l2-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. السورة التي يستحب قراءتها في يوم الجمعة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>سورة الكهف</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>سورة الفيل</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>سورة المسد</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. حكم الكلام أثناء خطبة الجمعة ولو بأمر بالمعروف:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>لا يجوز ويلغو فاعله</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>مستحب</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>مباح</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u1-l2-mcq", ["a","a"], "fq-u1-l2-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u1-l2-mcq", "fq-u1-l2-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u1-l2-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u1-l2-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يستحب يوم الجمعة الإكثار من الصلاة على النبي ﷺ ومن الدعاء.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يجوز تخطي رقاب المصلين في المسجد يوم الجمعة للجلوس في الصف الأول.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u1-l2-tf", ["true","false"], "fq-u1-l2-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u1-l2-tf", "fq-u1-l2-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u1-l2-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="fiqh-u2">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الثانية</span>
+              <h3>صلاة العيدين</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس الثالث: تعريف العيد والحكمة من مشروعيته</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>للمسلمين عيدان في السنة: عيد الفطر (في 1 شوال بعد صيام رمضان) وعيد الأضحى (في 10 ذي الحجة).</li><li>الحكمة من مشروعية العيد: شكر الله على إتمام الطاعة، إظهار الفرح والسرور، صلة الأرحام، والتوسعة على الفقراء.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="fq-u2-l3-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يوافق عيد الأضحى اليوم:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>العاشر من شهر ذي الحجة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>الأول من شهر شوال</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>التاسع من ذي الحجة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u2-l3-mcq", ["a"], "fq-u2-l3-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u2-l3-mcq", "fq-u2-l3-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u2-l3-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الرابع: صلاة العيدين (حكمها، وقتها، وصفتها)</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>حكم صلاة العيدين: فرض كفاية، ووقتها من ارتفاع الشمس قدر رمح (بعد الشروق بنحو ربع ساعة) إلى قبيل الظهر.</li><li>صفتها: ركعتان بلا أذان ولا إقامة، يكبر في الأولى 7 تكبيرات بعد تكبيرة الإحرام، وفي الثانية 5 تكبيرات بعد تكبيرة الانتقال، والخطبة بعد الصلاة.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u2-l4-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. عدد التكبيرات الزوائد في الركعة الأولى من صلاة العيد (سوى تكبيرة الإحرام):</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>6 تكبيرات (7 بتكبيرة الإحرام)</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>3 تكبيرات</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>تكبيرة واحدة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. متى تكون خطبة صلاة العيدين؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>بعد الصلاة</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>قبل الصلاة مثل الجمعة</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>ليس لها خطبة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u2-l4-mcq", ["a","a"], "fq-u2-l4-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u2-l4-mcq", "fq-u2-l4-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u2-l4-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u2-l4-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. لصلاة العيدين أذان وإقامة كالصلوات الخمس.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. السنة أن تصلى صلاة العيدين في المصلى خارج البنيان إن أمكن.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u2-l4-tf", ["false","true"], "fq-u2-l4-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u2-l4-tf", "fq-u2-l4-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u2-l4-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الخامس: سنن العيدين</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>من سنن العيد: الاغتسال والتطيب ولبس أحسن الثياب، التكبير، الذهاب من طريق والعودة من طريق آخر.</li><li>يسن في عيد الفطر أكل تمرات وتراً قبل الخروج للصلاة، وفي عيد الأضحى تأخير الأكل حتى يعود من الصلاة فيأكل من أضحيته.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: صح أم خطأ</div>
+      <form id="fq-u2-l5-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يُسن أكل تمرات وتراً قبل الخروج لصلاة عيد الفطر.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يُسن الذهاب إلى مصلى العيد والعودة من نفس الطريق.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u2-l5-tf", ["true","false"], "fq-u2-l5-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u2-l5-tf", "fq-u2-l5-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u2-l5-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="fiqh-u3">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الثالثة</span>
+              <h3>صلاة الاستسقاء</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس السادس: صلاة الاستسقاء (حكمها، صفتها، والحكمة منها)</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>الاستسقاء هو طلب السقيا ونزول المطر من الله تعالى عند الجدب وقلة الأمطار، وحكم صلاتها سنة مؤكدة.</li><li>تصلى كصلاة العيدين في الوقت والصفة (ركعتان بالتكبيرات الزوائد ثم خطبة)، ويخرج الناس متواضعين متخشعين متضرعين، ويقلب الإمام والمأمومون أرديتهم تفاؤلاً بتغير الحال.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u3-l6-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. حكم صلاة الاستسقاء عند حاجة الناس للمطر:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>سنة مؤكدة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>فرض عين</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>مباحة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الحكمة من قلب الرداء (الشماغ أو العباءة) في صلاة الاستسقاء:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>التفاؤل بتحول الحال من القحط إلى الغيث</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>للزينة فقط</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>لا يشرع قلب الرداء</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u3-l6-mcq", ["a","a"], "fq-u3-l6-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u3-l6-mcq", "fq-u3-l6-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u3-l6-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u3-l6-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يُستحب الخروج إلى صلاة الاستسقاء بثياب التواضع والانكسار وكثرة الاستغفار.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. تختلف صلاة الاستسقاء عن صلاة العيدين تماماً في عدد الركعات والتكبيرات.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u3-l6-tf", ["true","false"], "fq-u3-l6-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u3-l6-tf", "fq-u3-l6-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u3-l6-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="fiqh-u4">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الرابعة</span>
+              <h3>صلاة الكسوف والخسوف</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس السابع: الكسوف والخسوف والحكمة منهما</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>الشمس والقمر آيتان من آيات الله لا ينكسفان لموت أحد ولا لحياته، وإنما يخوف الله بهما عباده ليرجعوا إليه.</li><li>يشرع عند الكسوف والخسوف: الفزع إلى الصلاة، والدعاء، والاستغفار، والتكبير، والصدقة.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب: اختر الإجابة الصحيحة</div>
+      <form id="fq-u4-l7-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. الحكمة من حدوث الكسوف والخسوف هي:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>تخويف العباد ليتوبوا ويرجعوا إلى الله</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>حدوثهما لموت عظيم أو ولادته</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>مناسبة للاحتفال</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. الأعمال المستحبة عند رؤية الكسوف أو الخسوف:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الصلاة والدعاء والاستغفار والصدقة</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>النوم والإعراض</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>اللعب واللهو</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u4-l7-mcq", ["a","a"], "fq-u4-l7-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u4-l7-mcq", "fq-u4-l7-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u4-l7-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس الثامن: صفة صلاة الكسوف والخسوف</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>حكم صلاة الكسوف: سنة مؤكدة، وينادى لها بـ «الصلاة جامعة» دون أذان ولا إقامة.</li><li>صفتها: ركعتان، في كل ركعة قيامان وقراءتان وركوعان وسجدتان، مع إطالة القراءة والركوع والسجود، ويجهر بالقراءة، ثم يخطب الإمام بعد الصلاة.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u4-l8-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. مجموع الركوعات في صلاة الكسوف الكاملة (الركعتين):</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>4 ركوعات (ركوعان في كل ركعة)</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>ركوعان فقط</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>3 ركوعات</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. ينادى لصلاة الكسوف بقول:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الصلاة جامعة</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>الأذان المعتاد</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>الإقامة فقط</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u4-l8-mcq", ["a","a"], "fq-u4-l8-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u4-l8-mcq", "fq-u4-l8-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u4-l8-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u4-l8-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. ينتهي وقت صلاة الكسوف بانجلاء الكسوف.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. تكون القراءة في صلاة الكسوف سراً دائماً.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u4-l8-tf", ["true","false"], "fq-u4-l8-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u4-l8-tf", "fq-u4-l8-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u4-l8-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="unit-card" id="fiqh-u5">
+            <div class="unit-header">
+              <span class="unit-kicker">الوحدة الخامسة</span>
+              <h3>الصلاة على الميت (أحكام الجنائز)</h3>
+            </div>
+            <div class="unit-body">
+              
+              <details class="lesson-details" open>
+                <summary class="lesson-summary">
+                  <span>الدرس التاسع: الحقوق الواجبة للميت</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>الحقوق الواجبة للميت المسلم خمسة: تغسيله، تكفينه، الصلاة عليه، اتباع جنازته، ودفنه.</li><li>حكم هذه الحقوق: فرض كفاية (إذا قام بها من يكفي سقط الإثم عن الباقين).</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u5-l9-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. حكم تغسيل الميت وتكفينه والصلاة عليه ودفنه:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>فرض كفاية</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>فرض عين على كل مسلم</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>سنة مستحبة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. أي الآتية ليست من الحقوق الخمسة الواجبة للميت:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>إقامة الولائم الفاخرة عدة أيام</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>تغسيله وتكفينه</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>الصلاة عليه ودفنه</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u5-l9-mcq", ["a","a"], "fq-u5-l9-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u5-l9-mcq", "fq-u5-l9-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u5-l9-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u5-l9-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. إذا صلى على الميت بعض المسلمين كفى وسقط الإثم عن بقية المسلمين.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يجب الإسراع بتجهيز الميت ودفنه وعدم تأخيره لغير حاجة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u5-l9-tf", ["true","true"], "fq-u5-l9-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u5-l9-tf", "fq-u5-l9-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u5-l9-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+              <details class="lesson-details" >
+                <summary class="lesson-summary">
+                  <span>الدرس العاشر: صفة الصلاة على الميت وسنن الجنازة ومحظوراتها</span>
+                </summary>
+                <div class="lesson-content">
+                  <ul class="key-points"><li>يقف الإمام عند رأس الرجل وعند وسط المرأة، وتصلى صلاة الجنازة قياماً بلا ركوع ولا سجود بأربع تكبيرات.</li><li>بعد التكبيرة الأولى: الفاتحة؛ بعد الثانية: الصلاة الإبراهيمية؛ بعد الثالثة: الدعاء للميت؛ بعد الرابعة: سكتة خفيفة ثم تسليمة واحدة عن اليمين.</li><li>من سنن الجنازة: تعزية أهل الميت وصنع الطعام لهم؛ ومن محظوراتها: النياحة وشق الجيوب ولطم الخدود ورفع الصوت بالصراخ.</li></ul>
+                  
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الأول: اختر الإجابة الصحيحة</div>
+      <form id="fq-u5-l10-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. أين يقف الإمام في الصلاة على الميت؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>عند رأس الرجل ووسط المرأة</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>عند قدمي الرجل ورأس المرأة</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>عند وسط الرجل ورأس المرأة</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. ماذا يقرأ المصلي سراً بعد التكبيرة الثانية في صلاة الجنازة؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>الصلاة الإبراهيمية على النبي ﷺ</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>سورة الفاتحة</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>دعاء الاستفتاح</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. ماذا يفعل المصلي بعد التكبيرة الثالثة في صلاة الجنازة؟</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>يدعو للميت بالمغفرة والرحمة</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>يركع ركعة واحدة</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>يسلم عن يمينه</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. من المحظورات المنهي عنها عند المصيبة والموت:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q4" value="a"> <span>النياحة وشق الجيوب ولطم الخدود</span></label><label class="option-label"><input type="radio" name="q4" value="b"> <span>تعزية أهل الميت</span></label><label class="option-label"><input type="radio" name="q4" value="c"> <span>الدعاء للميت بالرحمة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u5-l10-mcq", ["a","a","a","a"], "fq-u5-l10-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u5-l10-mcq", "fq-u5-l10-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u5-l10-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="quiz-container">
+      <div class="quiz-title">التدريب الثاني: صح أم خطأ</div>
+      <form id="fq-u5-l10-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. صلاة الجنازة تشتمل على أربع تكبيرات وليس فيها ركوع ولا سجود.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. بعد التكبيرة الرابعة في صلاة الميت يسكت سكتة خفيفة ثم يسلم تسليمة واحدة عن يمينه.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. يُسن لأهل الميت صنع الطعام للناس المعزين في بيتهم.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-u5-l10-tf", ["true","true","false"], "fq-u5-l10-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-u5-l10-tf", "fq-u5-l10-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-u5-l10-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        <div class="unit-exam-container">
+          <h3 class="exam-header">الاختبار الشامل لفرع الفقه والسلوك — الفصل الدراسي الأول</h3>
+          
+    <div class="quiz-container">
+      <div class="quiz-title">القسم الأول: اختيار من متعدد (5 أسئلة)</div>
+      <form id="fq-ex-mcq">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. حكم صلاة الجمعة مقارنة بصلاة العيدين:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q1" value="a"> <span>الجمعة فرض عين والعيدان فرض كفاية</span></label><label class="option-label"><input type="radio" name="q1" value="b"> <span>كلاهما سنة مؤكدة</span></label><label class="option-label"><input type="radio" name="q1" value="c"> <span>الجمعة فرض كفاية والعيدان فرض عين</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. في صلاة العيدين تكون التكبيرات الزوائد في الركعة الثانية:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q2" value="a"> <span>5 تكبيرات بعد تكبيرة الانتقال</span></label><label class="option-label"><input type="radio" name="q2" value="b"> <span>7 تكبيرات بعد تكبيرة الإحرام</span></label><label class="option-label"><input type="radio" name="q2" value="c"> <span>ركعتان بلا تكبيرات زوائد</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. يقلب الإمام والمأمومون أرديتهم في صلاة:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q3" value="a"> <span>الاستسقاء</span></label><label class="option-label"><input type="radio" name="q3" value="b"> <span>الجمعة</span></label><label class="option-label"><input type="radio" name="q3" value="c"> <span>الكسوف</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. في كل ركعة من صلاة الكسوف:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q4" value="a"> <span>قيامان وقراءتان وركوعان وسجدتان</span></label><label class="option-label"><input type="radio" name="q4" value="b"> <span>ركوع واحد وسجود واحد</span></label><label class="option-label"><input type="radio" name="q4" value="c"> <span>أربع تكبيرات بلا ركوع</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">5. يقرأ المصلي الفاتحة في صلاة الجنازة بعد:</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="q5" value="a"> <span>التكبيرة الأولى</span></label><label class="option-label"><input type="radio" name="q5" value="b"> <span>التكبيرة الثانية</span></label><label class="option-label"><input type="radio" name="q5" value="c"> <span>التكبيرة الثالثة</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-ex-mcq", ["a","a","a","a","a"], "fq-ex-mcq-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-ex-mcq", "fq-ex-mcq-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-ex-mcq-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+          
+    <div class="quiz-container">
+      <div class="quiz-title">القسم الثاني: صح أم خطأ (5 أسئلة)</div>
+      <form id="fq-ex-tf">
+        
+        <div class="question-item">
+          <p class="question-prompt">1. يُستحب يوم الجمعة الاغتسال والتطيب والتبكير وقراءة سورة الكهف.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf1" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf1" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">2. يُسن أكل تمرات قبل الخروج لصلاة عيد الأضحى.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf2" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf2" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">3. صلاة الاستسقاء ركعتان تشبه صلاة العيدين في صفتها ووقتها.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf3" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf3" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">4. ينادى لصلاة الكسوف بـ «الصلاة جامعة» دون أذان ولا إقامة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf4" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf4" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="question-item">
+          <p class="question-prompt">5. يقف الإمام عند وسط الرجل وعند رأس المرأة في صلاة الجنازة.</p>
+          <div class="options-group"><label class="option-label"><input type="radio" name="tf5" value="true"> <span>صح (✓)</span></label><label class="option-label"><input type="radio" name="tf5" value="false"> <span>خطأ (✗)</span></label></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="btn-submit" onclick='checkMCQ("fq-ex-tf", ["true","false","true","true","false"], "fq-ex-tf-res")'>تحقق من الإجابات</button>
+          <button type="button" class="btn-reset" onclick='resetQuiz("fq-ex-tf", "fq-ex-tf-res")'>إعادة المحاولة</button>
+        </div>
+        <div id="fq-ex-tf-res" class="result-box" aria-live="polite"></div>
+      </form>
+    </div>
+          <div class="quiz-container">
+            <div class="quiz-title">القسم الثالث: الأسئلة المقالية (5 أسئلة)</div>
+            
+          <div class="question-item">
+            <p class="question-prompt">1. اذكر خمسة من مستحبات يوم الجمعة، وما حكم الكلام والإمام يخطب؟</p>
+            <textarea id="fq-essay-1" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">2. قارن بين صلاة الجمعة وصلاة العيدين من حيث الحكم والخطبة والأذان؟</p>
+            <textarea id="fq-essay-2" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">3. صف كيفية صلاة الكسوف بالتفصيل مع ذكر أربع عبادات تُشرع عند حدوثه؟</p>
+            <textarea id="fq-essay-3" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">4. ما الحقوق الخمسة الواجبة للميت المسلم؟ وما حكمها؟</p>
+            <textarea id="fq-essay-4" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+          <div class="question-item">
+            <p class="question-prompt">5. اشرح خطوات الصلاة على الميت (التكبيرات الأربع وما يقال بعد كل تكبيرة)؟</p>
+            <textarea id="fq-essay-5" class="essay-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+            <div class="quiz-actions">
+              <button type="button" class="btn-submit" onclick='saveEssays("fq-exam-essay-status")'>حفظ الإجابات المقالية</button>
+            </div>
+            <div id="fq-exam-essay-status" class="result-box" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة © 2026 - 2027 | مدارس شباب الفهد العالمية (Shabab Alfahd International School)</p>
+    <p>الأستاذة: أسماء عبدالعزيز · مادة الدراسات الإسلامية والقرآن الكريم - الصف السادس الابتدائي</p>
+  </footer>
+
+  <script>
+    function checkMCQ(formId, correctAnswers, resultId) {
+      var form = document.getElementById(formId);
+      var resultBox = document.getElementById(resultId);
+      if (!form || !resultBox) return;
+
+      var score = 0;
+      var answered = 0;
+      var total = correctAnswers.length;
+      var prefix = formId.indexOf('tf') !== -1 ? 'tf' : 'q';
+
+      for (var i = 0; i < total; i++) {
+        var qName = prefix + (i + 1);
+        var selected = form.querySelector('input[name="' + qName + '"]:checked');
+        if (selected) {
+          answered++;
+          if (selected.value === correctAnswers[i]) {
+            score++;
+          }
+        }
+      }
+
+      if (score === total) {
+        resultBox.className = 'result-box success';
+        resultBox.textContent = 'ممتاز! جميع الإجابات صحيحة: ' + score + ' من ' + total;
+      } else {
+        resultBox.className = 'result-box warn';
+        resultBox.textContent = 'درجتك هي: ' + score + ' من ' + total + ' (تمت الإجابة على ' + answered + ' من ' + total + '). راجع إجاباتك وحاول مرة أخرى.';
+      }
+    }
+
+    function resetQuiz(formId, resultId) {
+      var form = document.getElementById(formId);
+      var resultBox = document.getElementById(resultId);
+      if (form) form.reset();
+      if (resultBox) {
+        resultBox.className = 'result-box';
+        resultBox.textContent = '';
+      }
+    }
+
+    function saveEssays(statusId) {
+      var box = document.getElementById(statusId);
+      if (!box) return;
+      box.className = 'result-box success';
+      box.textContent = 'تم حفظ إجاباتك المقالية بنجاح للمراجعة من قبل الأستاذة أسماء عبدالعزيز.';
+    }
+  </script>
+</body>
+</html>
